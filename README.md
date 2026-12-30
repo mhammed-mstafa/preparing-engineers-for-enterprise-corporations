@@ -1,19 +1,15 @@
 # Find the SOLID | Not Optional
+- main repo: https://github.com/Anaks-CT/Resort_Management_BACKEND
 
-الريبو الأصلي: `Anaks-CT/Resort_Management_BACKEND`
-نسختي بعد الإصلاح: `mhammed-mstafa/Resort_Management_BACKEND` عند الكوميت `3456f62`
-main repo: https://github.com/Anaks-CT/Resort_Management_BACKEND
-my fork: https://github.com/mhammed-mstafa/Resort_Management_BACKEND
+- my fork: https://github.com/mhammed-mstafa/Resort_Management_BACKEND
 
 ## Your work
 
-راجعت ريبو Resort_Management_BACKEND: الأصل في Anaks-CT، ونسختي في mhammed-mstafa عند الكوميت 3456f62.
-مشيت على مسار الحجز من الـ route للـ controller للـ service للـ repository للـ model، وقرأت الكود اللي بيتصل بيه.
-سجلت كل مكان بيتكسر فيه مبدأ من SOLID: الملف والدالة والمبدأ بالاسم.
-صلحت كل واحدة في أصغر جزء، ونقلت القواعد لملفات مسؤوليتها واحدة، وشغّلت الـ typecheck والـ tests: مفيش أخطاء.
+- راجعت ريبو Resort_Management_BACKEND: الأصل في Anaks-CT، ونسختي في mhammed-mstafa عند الكوميت 3456f62.
+- مشيت على مسار الحجز من الـ route للـ controller للـ service للـ repository للـ model، وقرأت الكود اللي بيتصل بيه.
+- سجلت عدة اماكن بيتكسر فيه مبدأ من SOLID: الملف والدالة والمبدأ بالاسم.
 
-
-## 1. `src/services/booking.service.ts` : كلاس `BookingService`
+## 1. `src/services/booking.service.ts` : class `BookingService`
 
 - **المبدأ:** SRP
 - **الانتهاك:** كلاس واحد شايل 6 شغلات مختلفة:
@@ -31,7 +27,7 @@ my fork: https://github.com/mhammed-mstafa/Resort_Management_BACKEND
   - `mappers/booking.mapper.ts`: شكل الحجز في الـ API في مكان واحد.
   - `BookingService` بقى بينسّق بينهم بس.
 
-## 2. `src/services/booking.service.ts` : دالة `createBooking`
+## 2. `src/services/booking.service.ts` : function `createBooking`
 
 - **المبدأ:** OCP
 - **الانتهاك:** خصم العضوية كان سلسلة شروط على الـ string:
