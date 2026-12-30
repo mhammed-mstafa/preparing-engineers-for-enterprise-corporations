@@ -2,6 +2,7 @@
 
 الريبو الأصلي: `Anaks-CT/Resort_Management_BACKEND`
 نسختي بعد الإصلاح: `mhammed-mstafa/Resort_Management_BACKEND` عند الكوميت `3456f62`
+// https://github.com/mhammed-mstafa/Resort_Management_BACKEND
 
 ## Your work
 
@@ -10,12 +11,6 @@
 سجلت كل مكان بيتكسر فيه مبدأ من SOLID: الملف والدالة والمبدأ بالاسم.
 صلحت كل واحدة في أصغر جزء، ونقلت القواعد لملفات مسؤوليتها واحدة، وشغّلت الـ typecheck والـ tests: مفيش أخطاء.
 
-## كيف وصلت للريبو والمخالفة
-
-- دورت على ريبوهات عامة لمالكين هنود، و`Anaks-CT/Resort_Management_BACKEND` كان أنسب واحد: TypeScript + Express + Mongoose، وكل منطقه في مسار الحجز.
-- مسار الحجز هو اللي فيه منطق الأعمال الحقيقي، فبدأت منه: route ثم controller ثم service ثم repository ثم model، وقرأت الكود اللي بيتصل بيهم.
-- قارنت الحالة قبل الـ refactor (parent commit `5165a9b`) بالحالة بعده (`3456f62`)، ملف ورا ملف.
-- كل مخالفة تحت مبنية على الكود نفسه: اسم الملف والدالة والمبدأ بالاسم، مش تخمين.
 
 ## 1. `src/services/booking.service.ts` : كلاس `BookingService`
 
