@@ -2,8 +2,8 @@
 
 الريبو الأصلي: `Anaks-CT/Resort_Management_BACKEND`
 نسختي بعد الإصلاح: `mhammed-mstafa/Resort_Management_BACKEND` عند الكوميت `3456f62`
-
-https://github.com/mhammed-mstafa/Resort_Management_BACKEND
+main repo: https://github.com/Anaks-CT/Resort_Management_BACKEND
+my fork: https://github.com/mhammed-mstafa/Resort_Management_BACKEND
 
 ## Your work
 
